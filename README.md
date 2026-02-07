@@ -1,4 +1,5 @@
 # Firmascope — Coming Soon
+# Firmascope — Coming Soon
 
 Firmascope'un muhteşem **coming soon** sayfası.
 
